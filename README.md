@@ -6,10 +6,8 @@
 
 The front-end toolkit uses nodejs, yarn and gulp.
 
-Currently, in order to build the front-end toolkit, you will need to have node. To do this, do the following commands:
-```
-brew install node
-```
+Currently, in order to build the front-end toolkit, you will need to have node. To do this, you will need to install node 
+from [https://nodejs.org/en/download/](https://nodejs.org/en/download/)
 
 Install yarn with:
 
