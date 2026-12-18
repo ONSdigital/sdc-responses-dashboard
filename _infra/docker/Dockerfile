@@ -1,6 +1,7 @@
-FROM node:21-alpine AS yarn-compile
+FROM node:26-alpine AS yarn-compile
 WORKDIR /app
 COPY . /app
+RUN npm install -g yarn
 EXPOSE 8078
 COPY package*.json ./
 COPY yarn.lock ./

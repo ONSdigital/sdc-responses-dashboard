@@ -2,13 +2,13 @@ import gulp from "gulp";
 import babel from "gulp-babel";
 import cleanCSS from "gulp-clean-css";
 import rename from "gulp-rename";
-import del from "del";
+import { deleteAsync } from "del";
 import uglify from "gulp-uglify";
 import browserify from "browserify";
 import tap from "gulp-tap";
 import buffer from "gulp-buffer";
 
-gulp.task("clean:dist", () => del("app/static/dist/"));
+gulp.task("clean:dist", () => deleteAsync("app/static/dist/"));
 
 // transpile JS into ES5 for backwards compatibility
 gulp.task("transpile:scripts", () =>
