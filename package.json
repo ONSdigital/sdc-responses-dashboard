@@ -24,7 +24,7 @@
         "@babel/preset-env": "^7.1.5",
         "@babel/register": "^7.0.0",
         "browserify": "^17.0.1",
-        "del": "^3.0.0",
+        "del": "^9.0.1",
         "gulp": "5.0.0",
         "gulp-babel": "^8.0.0",
         "gulp-buffer": "^0.0.2",
@@ -34,6 +34,7 @@
         "gulp-uglify": "^3.0.1"
     },
     "dependencies": {
+        "@babel/plugin-transform-modules-systemjs": "^7.29.7",
         "@popperjs/core": "^2.11.8",
         "bootstrap": "^5.3.3",
         "datatables.net": "^1.13.8",
@@ -49,7 +50,8 @@
         "@babel/plugin-transform-modules-systemjs": "^7.29.7",
         "minimatch": "3.1.3",
         "qs": "6.15.2",
-        "shell-quote": "1.8.4"
+        "shell-quote": "1.8.4",
+        "jquery": "^3.7.1"
     },
     "overrides": {
         "@babel/plugin-transform-modules-systemjs": "^7.29.7",
